@@ -1,3 +1,3 @@
-a = 3 
-b = 1 
-print(a+b)
+a = 3123
+b = 1234 
+print(a*b)
